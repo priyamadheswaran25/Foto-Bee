@@ -1,0 +1,6 @@
+{
+  "name": "Footbee Photography",
+  "description": "Premium photography portfolio and studio website featuring luxury wedding, event, portrait, and cinematic photography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
